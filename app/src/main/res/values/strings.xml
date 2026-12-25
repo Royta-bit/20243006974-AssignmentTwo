@@ -4,6 +4,9 @@
     <!-- Game screen -->
     <string name="score_label">Score: %1$d</string>
     <string name="timer_label">Timer: %1$d</string>
+    <string name="score_initial">Score: 0</string>
+    <string name="timer_initial">Timer: 0</string>
+    <string name="hole_description">Mole hole</string>
 
     <!-- Player screen -->
     <string name="enter_name">Enter name</string>
