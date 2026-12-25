@@ -15,6 +15,11 @@
             android:name=".LeaderboardActivity"
             android:exported="false"
             android:noHistory="true" />
+
+        <activity
+            android:name=".PlayerActivity"
+            android:exported="false"
+            android:noHistory="true" />
     </application>
 
 </manifest>
