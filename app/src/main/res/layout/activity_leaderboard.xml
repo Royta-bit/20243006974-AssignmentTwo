@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
     Leaderboard screen (Appendix A - XML Layout Diagram - LeaderboardActivity).
-    The header holds the logo and the title; the five rows underneath are
+    The logo and the title sit at the top; the five rows underneath are
     duplicates of the same LinearLayout with the ids numbered 1 to 5.
 -->
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
@@ -14,19 +14,19 @@
         android:layout_width="match_parent"
         android:layout_height="0dp"
         android:layout_weight="1"
-        android:orientation="horizontal">
+        android:orientation="vertical">
 
         <ImageView
-            android:layout_width="0dp"
-            android:layout_height="match_parent"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
             android:layout_weight="1"
             android:contentDescription="@string/app_name"
             android:scaleType="fitCenter"
             android:src="@drawable/img_wakamole_text" />
 
         <TextView
-            android:layout_width="0dp"
-            android:layout_height="match_parent"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
             android:layout_weight="1"
             android:gravity="center"
             android:text="@string/leaderboard_title"
@@ -34,8 +34,8 @@
             android:textColor="@color/purple" />
 
         <LinearLayout
-            android:layout_width="0dp"
-            android:layout_height="match_parent"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
             android:layout_margin="20dp"
             android:layout_weight="9"
             android:orientation="vertical">
