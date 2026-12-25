@@ -1,0 +1,21 @@
+# Gradle / build output
+.gradle/
+build/
+app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Local machine configuration (contains the local Android SDK path)
+local.properties
+
+# Android Studio / IntelliJ files
+*.iml
+.idea/
+.DS_Store
+
+# Course material provided on Canvas (kept out of the repository)
+/Resources/
+/Screenshots and diagrams/
+/*.pdf
+/Submission Requirements.docx
