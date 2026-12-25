@@ -1,6 +1,9 @@
 <resources>
     <string name="app_name">Whack-a-Mole</string>
 
+    <!-- Main menu -->
+    <string name="play_game">Play Game</string>
+
     <!-- Game screen -->
     <string name="score_label">Score: %1$d</string>
     <string name="timer_label">Timer: %1$d</string>

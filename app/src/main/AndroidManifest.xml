@@ -9,6 +9,16 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.WhackAMole">
 
+        <!-- The menu is the launcher activity. -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
         <!-- noHistory keeps the back button returning to MainActivity, as in the
              UML state diagram (Appendix C). -->
         <activity
