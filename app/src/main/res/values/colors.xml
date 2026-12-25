@@ -1,0 +1,6 @@
+<resources>
+    <!-- Purple taken from the assignment specification (Appendix E) -->
+    <color name="purple">#6750A4</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>

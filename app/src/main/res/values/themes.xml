@@ -1,0 +1,25 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!--
+        Application theme. The screenshots in Appendix B show a light, action-bar free
+        screen with a white background, so the light Material 3 theme is used without
+        an action bar.
+    -->
+    <style name="Theme.WhackAMole" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/purple</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="android:statusBarColor">@color/white</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="m">true</item>
+        <item name="android:windowBackground">@color/white</item>
+    </style>
+
+    <!--
+        Text appearances used by the layouts. The names match the values shown on the
+        XML layout diagrams in Appendix A (Headline, Title, Large and Medium).
+    -->
+    <style name="TextAppearance.WhackAMole.Headline" parent="TextAppearance.Material3.HeadlineSmall" />
+    <style name="TextAppearance.WhackAMole.Title" parent="TextAppearance.Material3.TitleLarge" />
+    <style name="TextAppearance.WhackAMole.Large" parent="TextAppearance.Material3.TitleMedium" />
+    <style name="TextAppearance.WhackAMole.Medium" parent="TextAppearance.Material3.BodyLarge" />
+
+</resources>
