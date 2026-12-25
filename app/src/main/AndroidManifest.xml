@@ -8,6 +8,13 @@
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
         android:theme="@style/Theme.WhackAMole">
+
+        <!-- noHistory keeps the back button returning to MainActivity, as in the
+             UML state diagram (Appendix C). -->
+        <activity
+            android:name=".LeaderboardActivity"
+            android:exported="false"
+            android:noHistory="true" />
     </application>
 
 </manifest>
